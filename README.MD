@@ -1,6 +1,6 @@
 # Pantry Stock & Alert Board
 
-A lightweight inventory and expiration tracker built for community food pantries, mosques, and mutual-aid groups. Runs on SQLite, Python, and a single HTML dashboard—no cloud database or paid hosting required.
+A lightweight inventory and expiration tracker built for community food pantries and mutual-aid groups. Runs on SQLite, Python, and a single HTML dashboard—no cloud database or paid hosting required.
 
 ## Tech Stack
 - **SQL (SQLite):** Stores item names, categories, quantities, minimums, and expiration dates (`schema.sql`).
